@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stretch Snooze</string>
+    <string name="notification_channel_name">Stretch reminders</string>
+    <string name="notification_channel_desc">Alerts when it is time to stretch</string>
+    <string name="alarm_notification_title">Time to stretch</string>
+    <string name="alarm_notification_text">Stand up and move for a minute or two.</string>
+    <string name="action_snooze_5">Snooze 5 min</string>
+    <string name="action_snooze_15">Snooze 15 min</string>
+    <string name="action_done_now">Done — next interval</string>
+</resources>
